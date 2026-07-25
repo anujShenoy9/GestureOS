@@ -6,10 +6,6 @@ GestureOS is a computer vision project that replaces traditional mouse interacti
 
 ---
 
-## 🎥 Demo
-
-> *(Add your demo GIF or video here)*
-
 ![GestureOS Demo](assets/demo.gif)
 
 ---
