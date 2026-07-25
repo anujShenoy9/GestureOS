@@ -1,16 +1,19 @@
+# Python cache
 __pycache__/
 *.py[cod]
 *.pyo
 
+# Virtual environments
 .venv/
 venv/
 env/
 
+# VS Code
 .vscode/
 
+# Logs
 *.log
 
-.idea/
-
+# OS files
 .DS_Store
 Thumbs.db
